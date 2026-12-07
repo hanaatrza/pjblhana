@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pudora — Marketplace Pudding Cup Rp 3.000 (Vanila, Coklat, Vanila+Coklat)</title>
+  <meta
+    name="description"
+    content="Pudora jual pudding cup lembut Rp 3.000 per cup. Tersedia 3 varian: Vanila, Coklat, dan Vanila + Coklat. Pesan via WA 085608130132 atau ambil di Perumahan Griya Inti Permata Blok L."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="#top" class="brand">
+        <div class="brand-mark">P</div>
+        <div class="brand-text">
+          <strong>Pudora</strong>
+          <span>Pudding Cup Rp 3.000</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi Utama">
+        <a href="#menu">Menu Varian</a>
+        <a href="#cara-pesan">Cara Pesan</a>
+        <a href="#lacak">Cek Pesanan</a>
+        <a href="#lokasi">Alamat &amp; WA</a>
+        <a href="#ulasan">Ulasan</a>
+        <a href="/admin">Admin</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a
+          class="btn btn-wa btn-sm"
+          href="https://wa.me/6285608130132?text=Halo%20Pudora%2C%20saya%20mau%20pesan%20pudding%20cup%20Rp%203.000"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          WA 085608130132
+        </a>
+        <button type="button" class="btn btn-primary btn-sm" id="openCartBtn">
+          Keranjang <span class="cart-btn-badge" id="navCartCount">0</span>
+        </button>
+        <button
+          type="button"
+          class="btn btn-outline menu-toggle"
+          id="mobileMenuToggle"
+          aria-label="Buka menu navigasi"
+        >
+          ☰
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav-drawer" id="mobileNavDrawer">
+      <a href="#menu" class="mobile-nav-link">Menu 3 Varian Rasa</a>
+      <a href="#cara-pesan" class="mobile-nav-link">Cara Pesan</a>
+      <a href="#lacak" class="mobile-nav-link">Cek Status Pesanan</a>
+      <a href="#lokasi" class="mobile-nav-link">Lokasi Griya Inti Permata Blok L</a>
+      <a href="#ulasan" class="mobile-nav-link">Ulasan Pembeli</a>
+      <a href="/admin" class="mobile-nav-link">Dashboard Penjual (Admin)</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="pill-badge">🍮 Fresh Setiap Hari • Cuma Rp 3.000 / Cup</span>
+          <h1>Pudding Cup Lembut, Lumer &amp; Bikin Nagih</h1>
+          <p class="hero-lead">
+            Nikmati 3 varian rasa favorit dari <strong>Pudora</strong>: <strong>Vanila</strong>,
+            <strong>Coklat</strong>, dan <strong>Vanila + Coklat</strong>. Pesan online langsung
+            lewat website, WhatsApp <strong>085608130132</strong>, atau ambil di
+            <strong>Perumahan Griya Inti Permata Blok L</strong>.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#menu" class="btn btn-primary btn-lg">Pilih Varian Pudding</a>
+            <a
+              href="https://wa.me/6285608130132?text=Halo%20Pudora!%20Saya%20mau%20pesan%20pudding%20cup%20Rp%203.000."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-wa btn-lg"
+            >
+              Pesan via WhatsApp
+            </a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="highlight-chip">
+              <div class="icon">💰</div>
+              <div>
+                <strong>Rp 3.000 / Cup</strong>
+                <span>Semua varian sama hemat</span>
+              </div>
+            </div>
+            <div class="highlight-chip">
+              <div class="icon">📍</div>
+              <div>
+                <strong>Griya Inti Permata</strong>
+                <span>Ambil langsung di Blok L</span>
+              </div>
+            </div>
+            <div class="highlight-chip">
+              <div class="icon">📱</div>
+              <div>
+                <strong>WA 085608130132</strong>
+                <span>Respon cepat &amp; ramah</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-card">
+            <img
+              src="/images/hero-pudora.jpg"
+              alt="Tiga varian Pudding Cup Pudora: Vanila, Coklat, dan Vanila + Coklat"
+              onerror="this.src='/images/pudding-mix.jpg'"
+            />
+            <div class="hero-float-price">
+              <small>Harga Spesial Semua Rasa</small>
+              <strong>Rp 3.000 / cup</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="section" id="menu">
+      <div class="container">
+        <div class="section-header row">
+          <div>
+            <span class="section-kicker">Menu Pudora</span>
+            <h2 class="section-title">3 Varian Rasa Favorit — Rp 3.000/Cup</h2>
+            <p class="section-desc">
+              Pilih jumlah cup sesuai selera. Stok diperbarui otomatis dari sistem kami.
+            </p>
+          </div>
+          <button type="button" class="btn btn-outline btn-sm" id="refreshProductsBtn">
+            ↻ Muat Ulang Stok
+          </button>
+        </div>
+
+        <!-- Quick Bundles -->
+        <div class="bundle-strip" aria-label="Paket cepat">
+          <button type="button" class="bundle-pill" data-bundle="trio">
+            ✨ Paket Coba 3 Rasa (3 Cup = Rp 9.000)
+          </button>
+          <button type="button" class="bundle-pill" data-bundle="hemat6">
+            🎁 Paket Keluarga (6 Cup = Rp 18.000)
+          </button>
+          <button type="button" class="bundle-pill" data-bundle="rame12">
+            🎉 Paket Rame-Rame (12 Cup = Rp 36.000)
+          </button>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <!-- Rendered by JS from GET /api/products -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Cara Pesan -->
+    <section class="section section-soft" id="cara-pesan">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Mudah &amp; Fleksibel</span>
+          <h2 class="section-title">Cara Pesan Pudding Pudora</h2>
+          <p class="section-desc">
+            Bisa pesan dari HP, tablet, atau laptop — pilih ambil sendiri atau kirim pesan WhatsApp.
+          </p>
+        </div>
+
+        <div class="cards-3">
+          <div class="info-card">
+            <div class="step-num">1</div>
+            <h3>Pilih Varian &amp; Jumlah Cup</h3>
+            <p>
+              Tentukan jumlah cup Vanila, Coklat, atau Vanila + Coklat. Semua varian cuma
+              <strong>Rp 3.000 per cup</strong>.
+            </p>
+          </div>
+          <div class="info-card">
+            <div class="step-num">2</div>
+            <h3>Isi Data &amp; Pilih Pengambilan</h3>
+            <p>
+              Ambil langsung di <strong>Perumahan Griya Inti Permata Blok L</strong> atau pilih
+              pengantaran sekitar area perumahan.
+            </p>
+          </div>
+          <div class="info-card">
+            <div class="step-num">3</div>
+            <h3>Konfirmasi Otomatis ke WhatsApp</h3>
+            <p>
+              Pesanan tercatat di sistem dengan kode unik (mis. <code>PDR-A1B2C3</code>) dan siap
+              dikirim ke WA <strong>085608130132</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Track Order -->
+    <section class="section" id="lacak">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Transparan &amp; Real-Time</span>
+          <h2 class="section-title">Cek Status Pesanan</h2>
+          <p class="section-desc">
+            Masukkan kode pesanan yang Anda dapatkan setelah checkout untuk melihat status terkini.
+          </p>
+        </div>
+
+        <div class="track-box">
+          <form class="track-form" id="trackForm">
+            <input
+              type="text"
+              class="input"
+              id="trackCodeInput"
+              placeholder="Contoh: PDR-A1B2C3"
+              aria-label="Kode Pesanan"
+              required
+            />
+            <button type="submit" class="btn btn-primary">Lacak Pesanan</button>
+          </form>
+          <div id="trackResult" class="track-result hidden"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lokasi & WA -->
+    <section class="section section-soft" id="lokasi">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Kontak &amp; Alamat</span>
+          <h2 class="section-title">Pesan via WhatsApp atau Datang Langsung</h2>
+        </div>
+
+        <div class="cards-2">
+          <div class="info-card">
+            <h3>📍 Alamat Pengambilan (Pickup)</h3>
+            <p>
+              <strong>Perumahan Griya Inti Permata Blok L</strong><br />
+              Buka setiap hari pukul 08.00 – 21.00 WIB. Cocok untuk ambil langsung pesanan Anda dalam
+              kondisi dingin dan segar.
+            </p>
+            <div class="contact-actions">
+              <button
+                type="button"
+                class="btn btn-outline btn-sm"
+                id="copyAddressBtn"
+                data-copy="Perumahan Griya Inti Permata Blok L"
+              >
+                📋 Salin Alamat
+              </button>
+              <a
+                class="btn btn-soft btn-sm"
+                href="https://www.google.com/maps/search/?api=1&query=Perumahan+Griya+Inti+Permata+Blok+L"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                🗺️ Buka Google Maps
+              </a>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <h3>💬 WhatsApp Resmi Pudora</h3>
+            <p>
+              Nomor WhatsApp: <strong>085608130132</strong><br />
+              Tanya stok hari ini, pesan untuk acara arisan/ulang tahun/rapat, atau konfirmasi
+              pengantaran langsung lewat chat.
+            </p>
+            <div class="contact-actions">
+              <a
+                class="btn btn-wa btn-sm"
+                href="https://wa.me/6285608130132?text=Halo%20Pudora%2C%20saya%20ingin%20pesan%20pudding%20cup."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                💬 Chat WA Sekarang
+              </a>
+              <button
+                type="button"
+                class="btn btn-outline btn-sm"
+                id="copyWaBtn"
+                data-copy="085608130132"
+              >
+                📋 Salin Nomor WA
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section" id="ulasan">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Kata Pelanggan</span>
+          <h2 class="section-title">Ulasan Pembeli Pudora</h2>
+          <p class="section-desc">
+            Sudah mencoba pudding Pudora? Tulis pengalamanmu di sini!
+          </p>
+        </div>
+
+        <div class="reviews-layout">
+          <div class="review-list" id="reviewList">
+            <!-- Rendered by JS from GET /api/reviews -->
+          </div>
+
+          <form class="info-card" id="reviewForm">
+            <h3>Tulis Ulasan</h3>
+            <div class="form-group">
+              <label for="revName">Nama Anda</label>
+              <input class="input" id="revName" required placeholder="Misal: Dinda (Blok L)" />
+            </div>
+            <div class="form-group">
+              <label for="revVariant">Varian Favorit</label>
+              <select class="select" id="revVariant">
+                <option value="Vanila + Coklat">Vanila + Coklat</option>
+                <option value="Vanila">Vanila</option>
+                <option value="Coklat">Coklat</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="revRating">Rating</label>
+              <select class="select" id="revRating">
+                <option value="5">★★★★★ (5 - Sangat Enak)</option>
+                <option value="4">★★★★☆ (4 - Enak)</option>
+                <option value="3">★★★☆☆ (3 - Lumayan)</option>
+                <option value="2">★★☆☆☆ (2 - Kurang)</option>
+                <option value="1">★☆☆☆☆ (1 - Tidak Cocok)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="revComment">Komentar</label>
+              <textarea
+                class="textarea"
+                id="revComment"
+                rows="3"
+                required
+                placeholder="Ceritakan rasa & teksturnya..."
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Kirim Ulasan</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>🍮 Pudora</h3>
+          <p>
+            Marketplace pudding cup rumahan dengan 3 varian rasa favorit: Vanila, Coklat, dan
+            Vanila + Coklat. Harga hemat Rp 3.000 per cup.
+          </p>
+        </div>
+        <div>
+          <h4>Kontak &amp; Lokasi</h4>
+          <p>WhatsApp: <a href="https://wa.me/6285608130132" target="_blank" rel="noopener noreferrer">085608130132</a></p>
+          <p>Alamat: Perumahan Griya Inti Permata Blok L</p>
+          <p>Buka: Setiap Hari, 08.00 – 21.00 WIB</p>
+        </div>
+        <div>
+          <h4>Navigasi Cepat</h4>
+          <p><a href="#menu">Menu Varian</a></p>
+          <p><a href="#lacak">Cek Pesanan</a></p>
+          <p><a href="/admin">Dashboard Admin Penjual</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="yearNow"></span> Pudora Marketplace.</span>
+        <span>Responsif untuk HP, Tablet &amp; Laptop.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Cart Bar -->
+  <div class="mobile-cart-bar hidden" id="mobileCartBar">
+    <div>
+      <strong id="mobileBarCount">0 cup</strong> • <span id="mobileBarTotal">Rp 0</span>
+    </div>
+    <button type="button" class="btn btn-primary btn-sm" id="mobileBarOpenCart">
+      Lihat Keranjang &amp; Pesan
+    </button>
+  </div>
+
+  <!-- Cart & Checkout Slide-over Drawer -->
+  <div class="drawer-backdrop" id="cartDrawer" aria-hidden="true">
+    <div class="drawer-panel" role="dialog" aria-label="Keranjang Pesanan Pudora">
+      <div class="drawer-header">
+        <h2>🛒 Keranjang Pudora</h2>
+        <button type="button" class="btn btn-outline btn-sm" id="closeCartBtn">Tutup ✕</button>
+      </div>
+
+      <div class="drawer-body">
+        <div id="cartItemsContainer"></div>
+
+        <form id="checkoutForm" class="hidden">
+          <hr style="border: 0; border-top: 1px solid var(--border); margin: 16px 0;" />
+          <h3 style="margin: 0 0 12px; font-size: 1rem; color: var(--cocoa);">Data Pemesan</h3>
+
+          <div class="form-group">
+            <label for="custName">Nama Lengkap / Panggilan *</label>
+            <input class="input" id="custName" required placeholder="Contoh: Hana" />
+          </div>
+
+          <div class="form-group">
+            <label for="custPhone">Nomor WhatsApp *</label>
+            <input
+              class="input"
+              id="custPhone"
+              type="tel"
+              required
+              placeholder="Contoh: 0856xxxxxxxx"
+            />
+          </div>
+
+          <div class="form-group">
+            <label>Metode Pengambilan *</label>
+            <div class="radio-group" id="deliveryGroup">
+              <label class="radio-option active">
+                <input type="radio" name="deliveryMethod" value="pickup" checked />
+                <div>
+                  <strong>Ambil di Tempat (Gratis)</strong>
+                  <div class="muted">Perumahan Griya Inti Permata Blok L</div>
+                </div>
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="deliveryMethod" value="delivery" />
+                <div>
+                  <strong>Antar ke Alamat / COD</strong>
+                  <div class="muted">Tulis blok/alamat tujuan di bawah</div>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group hidden" id="deliveryAddressGroup">
+            <label for="custAddress">Alamat Pengantaran *</label>
+            <textarea
+              class="textarea"
+              id="custAddress"
+              rows="2"
+              placeholder="Contoh: Perumahan Griya Inti Permata Blok M No. 5"
+            ></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="paymentMethod">Metode Pembayaran</label>
+            <select class="select" id="paymentMethod">
+              <option value="cod">Bayar di Tempat / COD</option>
+              <option value="transfer">Transfer Bank</option>
+              <option value="qris">QRIS</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="orderNotes">Catatan (Opsional)</label>
+            <input
+              class="input"
+              id="orderNotes"
+              placeholder="Misal: Ambil jam 16.00, sertakan sendok"
+            />
+          </div>
+        </form>
+      </div>
+
+      <div class="drawer-footer">
+        <div class="summary-row">
+          <span>Total Cup</span>
+          <strong id="drawerTotalCups">0 cup</strong>
+        </div>
+        <div class="summary-row total">
+          <span>Total Bayar</span>
+          <span id="drawerTotalPrice">Rp 0</span>
+        </div>
+        <button type="button" class="btn btn-primary btn-block btn-lg" id="submitOrderBtn" disabled>
+          Buat Pesanan &amp; Kirim WA
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Order Success Modal -->
+  <div class="modal-backdrop" id="orderSuccessModal" aria-hidden="true">
+    <div class="modal-card">
+      <div style="text-align: center; margin-bottom: 14px;">
+        <div style="font-size: 2.5rem;">🎉</div>
+        <h2 style="margin: 6px 0 4px; color: var(--cocoa);">Pesanan Berhasil Dibuat!</h2>
+        <p class="muted" style="margin: 0;">Simpan kode pesanan Anda untuk melacak status.</p>
+      </div>
+
+      <div
+        style="background: var(--bg-soft); border: 1px dashed var(--primary); border-radius: 12px; padding: 14px; text-align: center; margin-bottom: 14px;"
+      >
+        <small class="muted">Kode Pesanan Anda</small>
+        <div
+          id="successOrderCode"
+          style="font-size: 1.5rem; font-weight: 800; color: var(--primary); letter-spacing: 1px;"
+        >
+          PDR-000000
+        </div>
+        <button type="button" class="btn btn-outline btn-sm" id="copyOrderCodeBtn" style="margin-top: 6px;">
+          📋 Salin Kode
+        </button>
+      </div>
+
+      <div id="successOrderDetails" style="font-size: 0.9rem; margin-bottom: 16px;"></div>
+
+      <div style="display: flex; flex-direction: column; gap: 10px;">
+        <a
+          id="successWaLink"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-wa btn-lg btn-block"
+        >
+          💬 Kirim Pesanan ke WA 085608130132
+        </a>
+        <button type="button" class="btn btn-soft btn-block" id="trackNewOrderBtn">
+          🔍 Cek Status Pesanan Ini
+        </button>
+        <button type="button" class="btn btn-outline btn-block" id="closeSuccessModalBtn">
+          Tutup
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

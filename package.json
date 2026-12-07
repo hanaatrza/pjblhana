@@ -1,0 +1,29 @@
+{
+  "name": "pudora-marketplace",
+  "version": "1.0.0",
+  "description": "Pudora — Website Marketplace Pudding Cup Fullstack (Vanila, Coklat, Vanila+Coklat)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "keywords": [
+    "pudora",
+    "pudding",
+    "marketplace",
+    "fullstack",
+    "express",
+    "sqlite"
+  ],
+  "author": "Pudora",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Pudora — Kelola Pesanan &amp; Stok Pudding</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="/" class="brand">
+        <div class="brand-mark">P</div>
+        <div class="brand-text">
+          <strong>Pudora Admin</strong>
+          <span>Kelola Pesanan &amp; Stok</span>
+        </div>
+      </a>
+      <div class="nav-actions">
+        <a href="/" class="btn btn-outline btn-sm">← Lihat Toko</a>
+        <button type="button" class="btn btn-soft btn-sm hidden" id="logoutBtn">Keluar</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <!-- Login Card -->
+      <section id="loginSection" class="info-card" style="max-width:420px;margin:24px auto;">
+        <h2 style="margin:0 0 6px;color:var(--cocoa);">Masuk Dashboard Penjual</h2>
+        <p class="muted" style="margin:0 0 16px;">
+          Masukkan PIN Admin Pudora untuk mengelola stok cup dan pesanan pelanggan.
+        </p>
+        <form id="adminLoginForm">
+          <div class="form-group">
+            <label for="adminPinInput">PIN Admin</label>
+            <input
+              type="password"
+              class="input"
+              id="adminPinInput"
+              placeholder="Default: pudora2026"
+              required
+            />
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Masuk Dashboard</button>
+        </form>
+      </section>
+
+      <!-- Dashboard -->
+      <section id="dashboardSection" class="hidden">
+        <div class="section-header row">
+          <div>
+            <span class="section-kicker">Ringkasan Toko</span>
+            <h1 class="section-title">Dashboard Penjual Pudora</h1>
+          </div>
+          <button type="button" class="btn btn-outline btn-sm" id="refreshAdminBtn">
+            ↻ Muat Ulang Data
+          </button>
+        </div>
+
+        <div class="kpi-grid" id="kpiGrid"></div>
+
+        <!-- Stok Varian -->
+        <div style="margin-bottom:32px;">
+          <h2 style="margin:0 0 12px;color:var(--cocoa);font-size:1.25rem;">
+            Stok &amp; Varian Pudding (Rp 3.000/cup)
+          </h2>
+          <div class="product-grid" id="adminProductsGrid"></div>
+        </div>
+
+        <!-- Daftar Pesanan -->
+        <div>
+          <div class="section-header row" style="margin-bottom:14px;">
+            <h2 style="margin:0;color:var(--cocoa);font-size:1.25rem;">Daftar Pesanan Masuk</h2>
+            <select class="select" id="statusFilter" style="max-width:220px;">
+              <option value="">Semua Status</option>
+              <option value="pending">Menunggu Konfirmasi</option>
+              <option value="diproses">Sedang Disiapkan</option>
+              <option value="siap_diambil">Siap Diambil / Diantar</option>
+              <option value="selesai">Selesai</option>
+              <option value="dibatalkan">Dibatalkan</option>
+            </select>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Kode &amp; Waktu</th>
+                  <th>Pemesan &amp; WA</th>
+                  <th>Item Pesanan</th>
+                  <th>Pengambilan</th>
+                  <th>Total</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="ordersTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/admin.js"></script>
+</body>
+</html>
